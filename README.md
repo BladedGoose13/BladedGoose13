@@ -44,8 +44,8 @@ Long term I want to do research in deep tech or R&D, and get really good at HPC,
 
 <table>
 <tr><td colspan="2"><sub><b>past year</b></sub></td></tr>
-<tr><td>contributions</td><td align="right"><b>306</b></td></tr>
-<tr><td>commits</td><td align="right"><b>286</b></td></tr>
+<tr><td>contributions</td><td align="right"><b>325</b></td></tr>
+<tr><td>commits</td><td align="right"><b>304</b></td></tr>
 <tr><td>public repos</td><td align="right"><b>9</b></td></tr>
 <tr><td>longest streak</td><td align="right"><b>5</b> days</td></tr>
 </table>
